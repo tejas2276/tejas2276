@@ -10,6 +10,7 @@ I hold an MSc in Data Science from the University of Nottingham and a BE in Info
 
 | Project | Question | Tools |
 | --- | --- | --- |
+| [The Price Is Right](https://github.com/tejas2276/The-Price-Is-Right) | Which offer should trigger an alert when similar products have different prices? | Python, Jaccard similarity, JavaScript |
 | [Water points in Tanzania](https://github.com/tejas2276/Water-Pump-Functionality-Prediction-in-Tanzania) | Which water points still work but need repairs? | Python, scikit-learn, CatBoost |
 | [Election sentiment](https://github.com/tejas2276/Sentiment-Analysis-of-the-2024-U.S-Presidential-Election-) | How does a single Spark model compare with models trained on separate data partitions? | PySpark, scikit-learn, SVM |
 | [Diabetic foot ulcer images](https://github.com/tejas2276/Computer-Aided-Diagnostic-System-for-Diabetic-Foot-Ulcers-) | Can a tree-based classifier use features from a neural network to distinguish four image categories? | TensorFlow, Xception, XGBoost |
